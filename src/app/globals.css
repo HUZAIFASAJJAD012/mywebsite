@@ -1133,3 +1133,21 @@ body:has(.home-page) .introduction-video[data-expanded="false"] .introduction-vi
 .article-content ul, .case-section ul { list-style: disc; }
 .article-content ol { list-style: decimal; }
 .article-content li::marker, .case-section li::marker { color: var(--brand-accent); }
+
+/* Website launch checklist tool */
+.launch-checklist { margin-block: 2rem 3rem; }
+.launch-progress { position: sticky; top: 5.5rem; z-index: 5; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; padding: 1rem 1.25rem; border: 1px solid var(--border); border-radius: 1rem; background: var(--background-elevated); }
+.launch-progress progress { flex: 1 1 8rem; height: .6rem; accent-color: var(--brand-accent); }
+.launch-progress .button { min-height: 40px; padding: .4rem 1rem; }
+.launch-progress .button:disabled { opacity: .5; cursor: not-allowed; }
+.launch-note { margin: .75rem 0 1.5rem; color: var(--text-muted); font-size: .9rem; }
+.launch-group { margin: 0 0 1.5rem; padding: 1.5rem; border: 1px solid var(--border); border-radius: 1rem; background: var(--surface); }
+.launch-group legend { padding-inline: .5rem; font-size: 1.25rem; font-weight: 750; }
+.launch-group legend span { margin-left: .5rem; color: var(--text-muted); font-size: .95rem; font-weight: 600; }
+.launch-group > p { margin: 0 0 1rem; color: var(--text-secondary); }
+.launch-group ul { display: grid; gap: .9rem; margin: 0; padding: 0; list-style: none; }
+.launch-group label { display: flex; gap: .8rem; align-items: flex-start; cursor: pointer; line-height: 1.5; }
+.launch-group input[type="checkbox"] { flex: none; width: 1.3rem; height: 1.3rem; margin-top: .15rem; accent-color: var(--brand-primary); }
+.launch-group details { margin: .35rem 0 0 2.1rem; color: var(--text-secondary); font-size: .95rem; }
+.launch-group summary { cursor: pointer; color: var(--text-muted); font-size: .9rem; }
+.launch-group details p { margin: .4rem 0 0; line-height: 1.6; }

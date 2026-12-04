@@ -32,7 +32,7 @@ describe("articles", () => {
 
   it("links only to pages that exist on the site", () => {
     const routes = new Set([
-      "/", "/about", "/contact", "/projects", "/services", "/articles", "/privacy",
+      "/", "/about", "/contact", "/projects", "/services", "/articles", "/privacy", "/tools/website-launch-checklist",
       ...gigs.map((gig) => `/services/${gig.slug}`),
       ...projects.map((project) => `/projects/${project.slug}`),
       ...articles.map((article) => `/articles/${article.slug}`),

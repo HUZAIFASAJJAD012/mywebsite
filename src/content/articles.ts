@@ -856,6 +856,7 @@ export async function POST(request: Request) {
             "**Keep third-party scripts under control.** Review analytics, chat, ads and widgets every few months.",
             "**Decide rebuild or repair.** A rebuild makes sense when the site is slow, hard to update or cannot be made accessible. Otherwise, targeted fixes cost less.",
           ] },
+          { type: "p", text: "You can work through these points with my free [website launch checklist](/tools/website-launch-checklist), which saves your progress in your browser." },
           { type: "p", text: "If you want an expert opinion, read about my [web development service](/services/web-development) or [small business websites](/services/small-business-websites). I work with clients in Kuwait and around the world, and you can see examples such as the [Al Khalifa Signature restaurant website](/projects/al-khalifa-signature)." },
         ],
       },
