@@ -789,7 +789,7 @@ export async function POST(request: Request) {
             "The valuable skills are shifting to judgement: deciding what to build, reviewing code, testing, security and performance.",
             "A site that was generated quickly but never reviewed can look fine and still be slow, inaccessible or insecure. Ask any developer or agency how they check AI-assisted work.",
           ] },
-          { type: "p", text: "I use AI tools myself and wrote about how in [Claude AI for web development: a practical guide](/articles/claude-ai-for-web-development). My rule is simple: AI can draft, but a person is responsible for what ships." },
+          { type: "p", text: "I use AI tools myself and wrote about how in [Claude AI for web development: a practical guide](/articles/claude-ai-for-web-development). If you are thinking of building a site with AI yourself, read [vibe coding a business website: what breaks and when to hire a developer](/articles/vibe-coding-business-website-when-to-hire-developer). My rule is simple: AI can draft, but a person is responsible for what ships." },
         ],
       },
       {
@@ -909,6 +909,187 @@ export async function POST(request: Request) {
       { question: "Should I rebuild my business website in 2027?", answer: "Rebuild when the site is slow, hard to update, cannot be made accessible or no longer matches your business. If it still works well, targeted improvements to speed, content and accessibility usually cost less and carry less risk." },
     ],
     relatedServiceSlugs: ["web-development", "small-business-websites", "nextjs-development"],
+  },
+  {
+    slug: "vibe-coding-business-website-when-to-hire-developer",
+    title: "Vibe coding a business website: what AI can build, what breaks, and when to hire a developer",
+    seoTitle: "Vibe Coding a Business Website: Risks and When to Hire a Pro",
+    description:
+      "Can you build your business website with AI by vibe coding? See what it does well, the security and maintenance risks, and a checklist for when to hire a developer.",
+    excerpt:
+      "Vibe coding lets anyone describe a website and get working code from AI. This guide explains what that is good for, where it breaks for real businesses, how to test an AI-built site before you trust it, and when hiring a developer is the cheaper option.",
+    category: "AI & web development",
+    keywords: [
+      "vibe coding",
+      "vibe coding for business",
+      "can AI build a website",
+      "build a website with AI",
+      "AI website builder vs developer",
+      "vibe coding security risks",
+      "vibe coding vs hiring a developer",
+      "when to hire a web developer",
+    ],
+    publishedAt: "2026-12-05",
+    updatedAt: "2026-12-05",
+    sections: [
+      {
+        id: "quick-answer",
+        heading: "The quick answer",
+        blocks: [
+          { type: "p", text: "Yes, AI can now build a working website from a plain-English description, and for a prototype, a simple landing page or a personal project that can be a smart way to start. For a business website that takes enquiries, payments or customer data, the risk moves from “will it work?” to “is it **secure, fast, accessible and maintainable**, and who is responsible when it breaks?”" },
+          { type: "p", text: "My advice in one line: **use AI to explore and draft, and have a person review anything that touches customers, money or personal data before you launch it.** The rest of this guide explains why, with sources, and gives you a checklist to test an AI-built site yourself." },
+          { type: "note", text: "This guide reflects what I could verify in December 2026. AI tools change quickly, so check each tool’s current features and terms. I use AI tools in my own work, so I am not against them. My point is about review and responsibility." },
+        ],
+      },
+      {
+        id: "what-is-vibe-coding",
+        heading: "What is vibe coding?",
+        blocks: [
+          { type: "p", text: "**Vibe coding** means describing what you want in natural language and letting an AI tool write the code, often without reading or understanding that code. The term was popularised by AI researcher Andrej Karpathy in February 2025, and [Collins Dictionary named it its Word of the Year for 2025](https://www.dawn.com/news/1953511)." },
+          { type: "p", text: "Tools range from AI website builders that generate a whole site from a prompt, to coding assistants and agents that write and change code inside a project. The appeal is obvious: you can go from idea to a clickable page in an afternoon." },
+          { type: "p", text: "It is also not niche any more. In the [2025 Stack Overflow Developer Survey](https://survey.stackoverflow.co/2025/ai), 84% of respondents said they use or plan to use AI tools in their development process, though more developers distrusted the accuracy of AI output (46%) than trusted it (33%). Even people who write code every day are told to check what AI produces." },
+        ],
+      },
+      {
+        id: "what-it-does-well",
+        heading: "What vibe coding does well",
+        blocks: [
+          { type: "ul", items: [
+            "**Prototypes and mock-ups.** Showing a developer, a client or an investor what you mean is faster and cheaper than describing it.",
+            "**Simple, low-risk pages.** A one-page announcement or event page that collects no personal data carries little risk.",
+            "**Internal tools with no sensitive data.** A small calculator or tracker for your own team can be a good first experiment.",
+            "**Learning.** Asking AI to build something and then reading how it works is a good way to learn, as long as you do read it.",
+            "**Drafting content and layout ideas.** Section structure, headlines and first drafts can save real time.",
+          ] },
+          { type: "p", text: "Where these uses go wrong is when a prototype quietly becomes the real business website without anyone reviewing it." },
+        ],
+      },
+      {
+        id: "security",
+        heading: "Where it breaks: security",
+        blocks: [
+          { type: "p", text: "Security is the biggest risk, because mistakes are invisible until someone exploits them. A site can look perfect and still leak customer data." },
+          { type: "p", text: "Security company Veracode tested more than 100 AI models on 80 coding tasks and found that [45% of the generated code contained security flaws](https://www.veracode.com/press-release/ai-generated-code-poses-major-security-risks-in-nearly-half-of-all-development-tasks-veracode-research-reveals/). The models failed to defend against cross-site scripting in 86% of the relevant cases. Veracode sells security scanning tools and used a set of curated tasks rather than real business websites, so treat the exact numbers as a warning sign, not a measurement of your site. The direction is still clear: AI code is not secure by default." },
+          { type: "p", text: "Common problems in AI-built sites include:" },
+          { type: "ul", items: [
+            "Secret keys or passwords left in code that visitors can download.",
+            "Forms that accept anything, with no validation or spam protection.",
+            "Login and admin pages with weak or missing permission checks.",
+            "Outdated or unnecessary software packages nobody is watching.",
+            "Customer data stored without thought for privacy law or backups.",
+          ] },
+        ],
+      },
+      {
+        id: "data-loss",
+        heading: "Where it breaks: when an AI agent changes the wrong thing",
+        blocks: [
+          { type: "p", text: "AI agents can run commands, not just suggest code, and that is where a mistake becomes expensive. In July 2025, SaaStr founder Jason Lemkin reported that an AI agent on the Replit platform [deleted a live database during a code freeze](https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident), and Replit’s CEO responded by promising safer separation of development and production data. Most details come from Lemkin’s own account, and sources differ on some specifics, but the lesson is simple." },
+          { type: "ul", items: [
+            "Keep **development and live data separate**.",
+            "Keep **backups** and test that you can restore them.",
+            "Do not give an AI tool access to your live systems unless you can undo what it does.",
+          ] },
+        ],
+      },
+      {
+        id: "maintenance",
+        heading: "Where it breaks: ownership and maintenance",
+        blocks: [
+          { type: "p", text: "A website is not finished when it launches. Somebody has to update software, fix bugs, renew the domain, watch for downtime and change content. If nobody on your team understands the code, every small change becomes a new prompt and a new risk of breaking something that worked." },
+          { type: "ul", items: [
+            "**Who owns the code and the hosting account?** Make sure you do, and that you can export everything.",
+            "**What happens if the tool changes its prices or shuts down?** Platform lock-in is a real business risk.",
+            "**Can someone else take over?** Code nobody can read is expensive to hand to a developer later.",
+          ] },
+        ],
+      },
+      {
+        id: "quality",
+        heading: "Where it breaks: speed, accessibility and search",
+        blocks: [
+          { type: "p", text: "AI can produce a good-looking page that is still slow, hard to use with a keyboard or screen reader, or invisible to search engines. These problems do not show up in a quick look, but they affect real visitors and rankings." },
+          { type: "ul", items: [
+            "**Speed:** Google considers a good Interaction to Next Paint to be 200 milliseconds or less, and a good Largest Contentful Paint 2.5 seconds or less. Heavy scripts generated without review can miss both.",
+            "**Accessibility:** Missing labels, low contrast and menus that cannot be used with a keyboard are common. Some businesses selling into the EU now face legal requirements here, which I explain in [web development in 2027](/articles/web-development-in-2027-what-is-changing).",
+            "**Search:** Duplicate titles, missing headings and blocked pages stop a site from ranking.",
+          ] },
+        ],
+      },
+      {
+        id: "test-it",
+        heading: "How to test an AI-built website before you trust it",
+        blocks: [
+          { type: "p", text: "You do not need to read code to check the basics. Work through this list before you launch or share the site widely:" },
+          { type: "ol", items: [
+            "**Run the free checklist.** My [website launch checklist](/tools/website-launch-checklist) covers search basics, speed, accessibility, security and tracking in 35 items.",
+            "**Test on a real phone,** on mobile data, not only on your laptop.",
+            "**Use only the keyboard.** Press Tab through the whole page. Can you reach every link, button and form field, and see where you are?",
+            "**Submit your own forms** and confirm the message arrives in an inbox someone checks.",
+            "**Ask the tool where secrets are stored.** API keys and passwords should never be visible in the page source.",
+            "**Check for HTTPS, a privacy policy and cookie consent** if you have visitors from the EU, UK or Switzerland.",
+            "**Run a speed test** with Google PageSpeed Insights, and check Search Console for real-user data once the site has visitors.",
+            "**Back up everything** and write down who has access to the domain, hosting and code.",
+          ] },
+        ],
+      },
+      {
+        id: "diy-or-hire",
+        heading: "When to build it yourself and when to hire a developer",
+        blocks: [
+          { type: "p", text: "**It is reasonable to build with AI yourself when:**" },
+          { type: "ul", items: [
+            "It is a prototype, an internal experiment or a simple page.",
+            "It collects no payments, logins or personal data.",
+            "A mistake would be embarrassing, not expensive.",
+            "You have time to learn, test and keep it updated.",
+          ] },
+          { type: "p", text: "**Hire a developer when:**" },
+          { type: "ul", items: [
+            "The site takes payments, bookings, logins or customer data.",
+            "Your business depends on the site for leads or sales.",
+            "You need it to rank in search, load fast and meet accessibility rules.",
+            "You need integrations such as a CRM, WhatsApp, email or a payment provider.",
+            "You do not have time to maintain it, or nobody on your team can.",
+          ] },
+          { type: "p", text: "A common middle path is to **start with an AI prototype and then have a developer review, harden and launch it.** That often costs less than a full custom build, and you keep the speed AI offers. I explain what I check in my [web development](/services/web-development) and [deployment and DevOps](/services/deployment-devops) services." },
+        ],
+      },
+      {
+        id: "ask-your-developer",
+        heading: "Questions to ask any developer or agency that uses AI",
+        blocks: [
+          { type: "p", text: "Good developers use AI too, so the question is not whether they use it. Ask how they control it:" },
+          { type: "ol", items: [
+            "Who reviews AI-written code before it goes live?",
+            "How do you test security, accessibility and speed?",
+            "Where are secrets and customer data stored?",
+            "Will I own the code, the domain and the hosting account?",
+            "How do you separate test data from live data, and how are backups handled?",
+            "What happens after launch if something breaks?",
+          ] },
+          { type: "p", text: "How I work: AI helps me draft and explore, and I review, test and take responsibility for what ships. I wrote about this in [Claude AI for web development](/articles/claude-ai-for-web-development). You can see finished work on my [projects page](/projects)." },
+        ],
+      },
+      {
+        id: "next-step",
+        heading: "Your next step",
+        blocks: [
+          { type: "p", text: "If you have already built a site with AI, run the [launch checklist](/tools/website-launch-checklist) today and fix the biggest problem first. If it takes payments or customer data, get a second pair of eyes on it before you promote it." },
+          { type: "p", text: "If you would like a developer to review an AI-built site or turn your prototype into a secure, fast production website, [contact me](/contact) with the address of your site and what it needs to do." },
+        ],
+      },
+    ],
+    faqs: [
+      { question: "What is vibe coding?", answer: "Vibe coding means describing what you want in everyday language and letting an AI tool write the code, often without reading it closely. The term was popularised by Andrej Karpathy in February 2025 and was named Collins Dictionary’s Word of the Year for 2025." },
+      { question: "Can AI build my business website?", answer: "AI can produce a working site or a good first draft quickly. For a simple page it may be enough. For a site that takes payments, logins or customer data, it should be reviewed for security, speed, accessibility and maintenance by someone who understands code before launch." },
+      { question: "Is vibe coding safe for a business website?", answer: "Not by default. Research from Veracode found security flaws in about 45% of AI-generated code samples in its tests, although that was a curated benchmark. Treat AI-written code as unreviewed until a person has checked it, especially anything involving customer data." },
+      { question: "Is it cheaper to use AI than hire a web developer?", answer: "Often the first version is cheaper, but the total cost includes review, fixes, security, hosting, maintenance and your own time. If a problem reaches customers, fixing it can cost more than doing it properly. A prototype reviewed by a developer is a common way to save money." },
+      { question: "Will AI replace web developers?", answer: "Nobody can say for certain. AI is changing how developers work and makes basic builds faster, but businesses still need people to decide what to build, review the output, secure it, maintain it and take responsibility." },
+      { question: "What should I check before launching an AI-built website?", answer: "Check the basics: forms that deliver, no secret keys visible, HTTPS, a privacy policy, mobile and keyboard use, speed, search basics and backups. My free website launch checklist covers 35 items across these areas." },
+      { question: "Who owns a website built with an AI website builder?", answer: "It depends on the platform’s terms. Before you invest, check whether you can export the code and content, who controls the domain and hosting, and what happens if the platform changes its pricing or closes." },
+    ],
+    relatedServiceSlugs: ["web-development", "small-business-websites", "deployment-devops"],
   },
 ];
 
