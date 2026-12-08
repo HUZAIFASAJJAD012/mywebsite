@@ -28,6 +28,33 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "softwareforge",
+    title: "SoftwareForge",
+    seoTitle: "SoftwareForge Agency Website Development Case Study",
+    shortDescription: "A bold agency website presenting services, industries, products, portfolio and case studies, with call booking and WhatsApp contact.",
+    summary: "A responsive Next.js website for a software and design agency, organising its services, industries, product listings, portfolio, blog and case studies into one clear structure with direct ways to book a call or get in touch.",
+    category: ["Web Development", "Agency Website"],
+    filterGroup: "Business websites",
+    role: ["Full-Stack Web Developer"],
+    stack: ["Next.js", "Responsive design", "Call booking", "WhatsApp contact"],
+    liveUrl: "https://softwareforge.agency/",
+    featured: false,
+    coverImage: "/softwareforge-cover.jpg",
+    coverTone: "indigo",
+    challenge: "Present an agency with many services, industries, products and projects in a way visitors can scan quickly, while giving serious prospects an easy way to start a conversation.",
+    solution: "A dark, high-contrast Next.js site with a bold home page, dedicated pages for services, industries, products, portfolio, blog and case studies, individual project pages, and clear calls to book a strategy call, email, phone or message on WhatsApp.",
+    responsibilities: [
+      "Built the agency website as a responsive Next.js application",
+      "Structured services, industries, products, portfolio and case-study pages",
+      "Created individual project pages for the portfolio",
+      "Developed a blog and case-study section for search visibility",
+      "Added clear call-booking, email, phone and WhatsApp contact routes",
+      "Prepared the production website for deployment",
+    ],
+    status: "live",
+    serviceSlugs: ["web-development", "nextjs-development", "business-landing-page"],
+  },
+  {
     slug: "ewindi",
     title: "Ewindi",
     seoTitle: "Ewindi Digital Library SaaS Platform Case Study",
