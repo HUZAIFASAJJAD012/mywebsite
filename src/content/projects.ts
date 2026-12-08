@@ -28,6 +28,33 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "ewindi",
+    title: "Ewindi",
+    seoTitle: "Ewindi Digital Library SaaS Platform Case Study",
+    shortDescription: "A bilingual digital library for ebooks, audiobooks, magazines and articles in English and French, with free previews and a monthly subscription.",
+    summary: "A responsive Next.js subscription platform where readers search a bilingual catalogue of ebooks, audiobooks, magazines and articles, preview titles for free, buy single titles or unlock the whole library, and keep their reading in a personal library.",
+    category: ["SaaS Product", "Digital Library"],
+    filterGroup: "Web applications",
+    role: ["Full-Stack Web Developer"],
+    stack: ["Next.js", "Subscription platform", "English and French", "Responsive design"],
+    liveUrl: "https://ewindi.com/en",
+    featured: false,
+    coverImage: "/ewindi-cover.jpg",
+    coverTone: "rose",
+    challenge: "Let readers discover and sample a large catalogue in two languages, then choose between free reading, one-off purchases and a subscription, without making the choice confusing.",
+    solution: "A SaaS reading platform with a search-first home page, shelves for ebooks, audiobooks, magazines and articles, category browsing, free previews of premium titles, a clear pricing page with free, pay-per-title and monthly plans, sign-in, and an English and French interface with currency and light and dark theme controls.",
+    responsibilities: [
+      "Built the subscription reading platform as a responsive Next.js web application",
+      "Created a search-first home page and shelves for ebooks, audiobooks, magazines and articles",
+      "Developed category browsing and individual title pages",
+      "Built the pricing experience for free, pay-per-title and monthly plans",
+      "Implemented sign-in and sign-up flows and a personal library",
+      "Added an English and French interface with currency and theme controls",
+    ],
+    status: "live",
+    serviceSlugs: ["web-development", "full-stack-development", "nextjs-development"],
+  },
+  {
     slug: "bookmylime",
     title: "Book My Lime",
     seoTitle: "Book My Lime Event Ticketing Platform Case Study",

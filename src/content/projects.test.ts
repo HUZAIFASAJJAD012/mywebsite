@@ -21,8 +21,9 @@ describe("project content", () => {
     ]);
   });
 
-  it("lists the newest projects first, so Book My Lime then Luna Ember lead the projects page", () => {
-    expect(projects.slice(0, 2)).toEqual([
+  it("lists the newest projects first: Ewindi, Book My Lime, then Luna Ember", () => {
+    expect(projects.slice(0, 3)).toEqual([
+      expect.objectContaining({ slug: "ewindi", liveUrl: "https://ewindi.com/en", coverImage: "/ewindi-cover.jpg", status: "live" }),
       expect.objectContaining({ slug: "bookmylime", liveUrl: "https://www.bookmylime.com/", coverImage: "/bookmylime-cover.jpg", status: "live" }),
       expect.objectContaining({ slug: "luna-ember", liveUrl: "https://luna-ember-two.vercel.app/", coverImage: "/luna-ember-cover.jpg", status: "live" }),
     ]);
