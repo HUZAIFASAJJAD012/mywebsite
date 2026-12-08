@@ -28,6 +28,33 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "bookmylime",
+    title: "Book My Lime",
+    seoTitle: "Book My Lime Event Ticketing Platform Case Study",
+    shortDescription: "A Caribbean event-ticketing marketplace for Trinidad & Tobago with event discovery, verified ticket resale and buyer and organizer accounts.",
+    summary: "A responsive Next.js ticketing marketplace where people discover events by vibe, price and date, buy tickets, resell them through a verified marketplace and plan nights out with friends, while organizers can sign up to sell their own events.",
+    category: ["Web Application", "Ticketing Marketplace"],
+    filterGroup: "Web applications",
+    role: ["Full-Stack Web Developer"],
+    stack: ["Next.js", "Event marketplace", "Verified ticket resale", "English, Spanish and French"],
+    liveUrl: "https://www.bookmylime.com/",
+    featured: false,
+    coverImage: "/bookmylime-cover.jpg",
+    coverTone: "teal",
+    challenge: "Give event-goers one trusted place to find events, buy tickets and resell them safely, while giving organizers a way to sell, in a market where fake and duplicated tickets are a real worry.",
+    solution: "A ticketing marketplace with event search and filters, a verified resale section with buyer and seller protection pages, user accounts with tickets, wishlist and resale listings, a social calendar for planning with friends, organizer sign-up, country pages and an English, Spanish and French language switch.",
+    responsibilities: [
+      "Built the ticketing marketplace as a responsive Next.js web application",
+      "Created event discovery with search and vibe, price and date filters",
+      "Developed the verified ticket resale marketplace and protection pages",
+      "Built buyer accounts with tickets, wishlist and resale listings",
+      "Added organizer sign-up and a social calendar for planning events with friends",
+      "Added country pages and an English, Spanish and French language switch",
+    ],
+    status: "live",
+    serviceSlugs: ["web-development", "ecommerce-development", "full-stack-development"],
+  },
+  {
     slug: "luna-ember",
     title: "Luna Ember Restaurant",
     seoTitle: "Luna Ember Restaurant Website Case Study",

@@ -21,13 +21,11 @@ describe("project content", () => {
     ]);
   });
 
-  it("lists Luna Ember first so it leads the projects page", () => {
-    expect(projects[0]).toMatchObject({
-      slug: "luna-ember",
-      liveUrl: "https://luna-ember-two.vercel.app/",
-      coverImage: "/luna-ember-cover.jpg",
-      status: "live",
-    });
+  it("lists the newest projects first, so Book My Lime then Luna Ember lead the projects page", () => {
+    expect(projects.slice(0, 2)).toEqual([
+      expect.objectContaining({ slug: "bookmylime", liveUrl: "https://www.bookmylime.com/", coverImage: "/bookmylime-cover.jpg", status: "live" }),
+      expect.objectContaining({ slug: "luna-ember", liveUrl: "https://luna-ember-two.vercel.app/", coverImage: "/luna-ember-cover.jpg", status: "live" }),
+    ]);
   });
 
   it("includes the Pigs Can Fly interactive project", () => {
