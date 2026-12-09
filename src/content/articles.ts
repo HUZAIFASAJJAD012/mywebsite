@@ -2,7 +2,8 @@ export type ArticleBlock =
   | { type: "p"; text: string }
   | { type: "ul" | "ol"; items: string[] }
   | { type: "code"; language: string; code: string }
-  | { type: "note"; text: string };
+  | { type: "note"; text: string }
+  | { type: "figure"; src: string; alt: string; caption: string; width: number; height: number };
 
 export type ArticleSection = { id: string; heading: string; blocks: ArticleBlock[] };
 
@@ -1076,6 +1077,7 @@ export async function POST(request: Request) {
         heading: "Your next step",
         blocks: [
           { type: "p", text: "If you have already built a site with AI, run the [launch checklist](/tools/website-launch-checklist) today and fix the biggest problem first. If it takes payments or customer data, get a second pair of eyes on it before you promote it." },
+          { type: "p", text: "Wondering what a professionally built site would cost instead? See [how much a website costs in 2026](/articles/how-much-does-a-website-cost-2026)." },
           { type: "p", text: "If you would like a developer to review an AI-built site or turn your prototype into a secure, fast production website, [contact me](/contact) with the address of your site and what it needs to do." },
         ],
       },
@@ -1091,6 +1093,154 @@ export async function POST(request: Request) {
     ],
     relatedServiceSlugs: ["web-development", "small-business-websites", "deployment-devops"],
   },
+  {
+    slug: "how-much-does-a-website-cost-2026",
+    title: "How much does a website cost in 2026? Real price ranges for small businesses",
+    seoTitle: "How Much Does a Website Cost in 2026? Price Ranges & Fees",
+    description:
+      "What a small business website costs in 2026: DIY, freelancer and agency price ranges, yearly running costs, hidden fees, and how to get a fair, comparable quote.",
+    excerpt:
+      "A plain-English guide to website pricing: what DIY, freelancers and agencies typically charge, what makes the price go up, what you pay every year after launch, and the questions that get you a quote you can actually compare.",
+    category: "Web development",
+    keywords: [
+      "how much does a website cost",
+      "website cost 2026",
+      "small business website cost",
+      "cost to build a website",
+      "website development cost",
+      "freelance web developer cost",
+      "website maintenance cost",
+      "how much to hire a web developer",
+    ],
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-09",
+    sections: [
+      {
+        id: "quick-answer",
+        heading: "The quick answer",
+        blocks: [
+          { type: "p", text: "Published 2026 pricing guides put a typical **small business website of 5 to 10 pages** at roughly **$300 to $1,000 if you build it yourself**, **$1,500 to $5,000 with a freelancer**, and **$5,000 to $15,000 with an agency**. Online stores, booking systems and custom web applications cost more, and every site has small yearly running costs after launch." },
+          { type: "p", text: "Those are ranges, not quotes. Where you land depends on how many pages you need, how custom the design is, which features you need, and who is building it. The rest of this guide explains each factor so that you can read a quote and know whether it is fair." },
+          { type: "note", text: "The figures here come from public pricing guides, many written by companies that sell hosting, website builders or agency services, so treat them as rough benchmarks. Prices also differ between countries. I am not quoting my own rates in this article: a real price needs a conversation about your scope." },
+        ],
+      },
+      {
+        id: "price-by-route",
+        heading: "What a website costs by how you build it",
+        blocks: [
+          { type: "figure", src: "/articles/website-cost-by-route.png", width: 1600, height: 900, alt: "Horizontal bar chart of typical small business website costs: do it yourself $300 to $1,000, freelancer $1,500 to $5,000, agency $5,000 to $15,000.", caption: "Typical ranges for a 5 to 10 page small business website, based on [WebFX](https://www.webfx.com/blog/web-design/website-costs/), [WP Engine](https://wpengine.com/blog/how-much-does-a-small-business-website-cost-in-2026/) and [Hostinger](https://www.hostinger.com/tutorials/how-much-small-business-website-cost/) guides. Estimates, not quotes." },
+          { type: "ul", items: [
+            "**Do it yourself ($300 to $1,000).** You use a website builder or a WordPress theme and do the setup, writing and photos yourself. You pay mostly for the platform and your own time. It works well for a simple site if you have the patience and a clear idea of what you want.",
+            "**Freelancer ($1,500 to $5,000, sometimes higher).** One developer or designer handles design, build and launch, and you talk to the person doing the work. WebFX notes that freelancers can charge anywhere from $1,500 to $7,000 for a small business site, depending on the features.",
+            "**Agency ($5,000 to $15,000 and up).** A team covers strategy, design, development and content. You get more people and process, and you pay for that overhead. Some guides, such as [Elementor’s breakdown](https://elementor.com/blog/ultimate-website-design-cost-breakdown-guide/), put professional agency projects much higher, so always ask what is included.",
+          ] },
+          { type: "p", text: "A cheaper route is not automatically worse and an expensive one is not automatically better. What matters is whether the person building your site understands your business and will still be reachable after launch." },
+        ],
+      },
+      {
+        id: "what-drives-price",
+        heading: "What makes a website cost more",
+        blocks: [
+          { type: "figure", src: "/articles/website-price-factors.png", width: 1600, height: 900, alt: "Illustration of five steps rising from left to right: brochure site, custom design, bookings and forms, online store, web application, showing that added features raise the cost.", caption: "Illustrative, not to scale. The order is consistent across pricing guides; the exact gaps depend on your scope." },
+          { type: "p", text: "Almost every price difference comes down to **hours of work and risk**. These are the factors that move a quote the most:" },
+          { type: "ul", items: [
+            "**Number of pages and content types.** Ten pages take longer than three. A blog, a portfolio or a service directory adds structure that has to be designed and built.",
+            "**Custom design versus a template.** A design built around your brand takes much more time than adjusting a ready-made theme.",
+            "**Forms and booking.** A contact form is simple. Online booking, quote calculators or payment on deposit need logic, testing and often a third-party service.",
+            "**An online store.** Products, variations, payments, delivery rules, tax and stock management add real complexity. Several guides put e-commerce features alone in the thousands.",
+            "**Logins and custom features.** Customer accounts, dashboards and admin tools turn a website into a web application, which is a different scale of project.",
+            "**Integrations.** Connecting the site to a CRM, email tool, accounting software or an existing system takes time on both sides.",
+            "**Multiple languages.** Right-to-left and bilingual sites need design and testing for each language, not just translation.",
+            "**Speed, accessibility and SEO work.** These are often skipped in cheap quotes. They are cheaper to build in from the start than to bolt on later.",
+          ] },
+        ],
+      },
+      {
+        id: "running-costs",
+        heading: "What you pay every year after launch",
+        blocks: [
+          { type: "figure", src: "/articles/website-running-costs.png", width: 1600, height: 900, alt: "Horizontal bar chart of yearly website running costs: domain $10 to $20, hosting $60 to $100, SSL free for most sites, maintenance $200 to $1,000.", caption: "Typical yearly ranges for a small business site, from [Hostinger](https://www.hostinger.com/tutorials/website-maintenance-cost/) and [GoDaddy](https://www.godaddy.com/resources/skills/website-maintenance-cost) maintenance guides. Estimates; your providers set the real prices." },
+          { type: "p", text: "The build is a one-off cost, but a live website has ongoing costs. For a small site the fixed ones are modest:" },
+          { type: "ul", items: [
+            "**Domain name:** roughly $10 to $20 a year to renew.",
+            "**Hosting:** around $60 to $100 a year on typical shared plans, and more for managed or high-traffic setups.",
+            "**SSL certificate (the padlock for HTTPS):** free for most small sites, and about $10 to $100 a year if you buy one.",
+            "**Maintenance:** software updates, backups, security checks and small fixes. Guides quote anywhere from a few hundred dollars a year for a small site to several thousand for larger ones. GoDaddy’s range for small to medium sites is $600 to $6,000 a year.",
+          ] },
+          { type: "p", text: "Maintenance is the line people forget. If you do not pay for it, you will pay with your own time, or with a slow, outdated or hacked site later. Ask any developer you hire what happens after launch and whether support is included." },
+        ],
+      },
+      {
+        id: "hidden-costs",
+        heading: "Hidden costs people forget",
+        blocks: [
+          { type: "p", text: "Elementor suggests budgeting an extra 10% to 20% on top of the quoted price for things that appear along the way. These are the usual suspects:" },
+          { type: "ul", items: [
+            "**Content.** Someone has to write the text and supply photos. Professional copywriting and photography can cost more than the website itself.",
+            "**Premium tools.** Paid themes, plugins, stock images, fonts, booking or email software, often billed monthly.",
+            "**Legal pages.** A privacy policy, terms and a cookie notice, especially if you collect data or run ads and analytics.",
+            "**Revisions beyond the plan.** Most quotes include a set number of change rounds. Extra rounds are billed.",
+            "**Migration.** Moving content from an old website, including redirects so that you do not lose search rankings.",
+            "**Your own time.** Feedback, approvals and gathering material often take longer than expected and can delay launch.",
+          ] },
+        ],
+      },
+      {
+        id: "get-a-fair-quote",
+        heading: "How to get a quote you can compare",
+        blocks: [
+          { type: "p", text: "Two quotes for “a website” are rarely comparable. Send every developer the same short brief so that the answers line up:" },
+          { type: "ol", items: [
+            "**Goal.** What should the website do for the business: calls, bookings, sales, trust?",
+            "**Pages and features.** List the pages you expect and anything beyond a contact form.",
+            "**Examples.** Two or three websites you like and what you like about them.",
+            "**Content.** Who provides the text, photos and logo, and what already exists.",
+            "**Languages and markets.** One language or more, and where your customers are.",
+            "**Timeline and budget range.** Sharing a range helps the developer propose something realistic.",
+          ] },
+          { type: "p", text: "Then ask each person the same questions: what is included, how many revision rounds there are, who owns the code, domain and hosting accounts, what support you get after launch, and what is **not** included. The answer to the last question is often the most useful." },
+          { type: "p", text: "When the site is built, run through my free [website launch checklist](/tools/website-launch-checklist) before you go live. It covers 35 checks on speed, search, security and accessibility, and it works for any website, whoever built it." },
+        ],
+      },
+      {
+        id: "save-money",
+        heading: "How to save money without cutting corners",
+        blocks: [
+          { type: "ul", items: [
+            "**Start smaller.** Launch with the pages that earn money and add the rest later. A focused five-page site often outperforms a sprawling twenty-page one.",
+            "**Prepare your content early.** Text and photos ready before the project starts remove a common source of delays and extra charges.",
+            "**Skip features you cannot yet justify.** Add the blog, the booking system or the store when the business needs it.",
+            "**Choose a platform you can live with.** If you will update the site yourself every week, a good editing experience matters. [Next.js versus WordPress](/articles/nextjs-vs-wordpress-business-website) explains the trade-offs.",
+            "**Be careful with AI shortcuts.** AI tools can speed up drafts, but unreviewed code can be insecure or hard to maintain. [When vibe coding is fine and when to hire a developer](/articles/vibe-coding-business-website-when-to-hire-developer) covers the risks.",
+          ] },
+        ],
+      },
+      {
+        id: "red-flags",
+        heading: "Quote red flags",
+        blocks: [
+          { type: "ul", items: [
+            "A price far below every other quote with no explanation of what is left out.",
+            "No written scope, or a scope that only says “website”.",
+            "The developer keeps ownership of your domain, hosting account or source code.",
+            "No mention of mobile layout, speed, security or accessibility.",
+            "Pressure to pay everything up front, with no milestones.",
+            "No plan for support after launch.",
+          ] },
+          { type: "p", text: "If you would like a written, itemised estimate for your own project, you can [contact me](/contact) with your brief. I will tell you what is realistic for your scope, including if a simpler option would serve you better." },
+        ],
+      },
+    ],
+    faqs: [
+      { question: "How much does a small business website cost in 2026?", answer: "Published pricing guides put a 5 to 10 page small business website at about $300 to $1,000 if you build it yourself, $1,500 to $5,000 with a freelancer and $5,000 to $15,000 with an agency. Online stores, booking and custom features cost more. These are rough ranges, so get written quotes for your own scope." },
+      { question: "How much does it cost to run a website each year?", answer: "A small site typically needs a domain (about $10 to $20 a year), hosting (about $60 to $100 a year on common plans) and maintenance. An SSL certificate is free on most small sites. Maintenance is the most variable cost, from a few hundred dollars a year to several thousand for larger sites." },
+      { question: "Is it cheaper to build a website myself?", answer: "The upfront cost is lower, often a few hundred dollars, but you pay with your time and you take responsibility for design, speed, security and search basics. It suits simple sites and owners who enjoy the work. A professional build usually pays off when the website is central to getting customers." },
+      { question: "Why do website quotes vary so much?", answer: "Because the scope varies. Page count, custom design, e-commerce, booking, logins, integrations and languages all change the hours of work. Quotes also differ in what they include, such as content, revisions, testing and support, so compare scope before comparing price." },
+      { question: "Do I have to pay for website maintenance?", answer: "You need it done, either by paying someone or by doing it yourself. Software needs updating, backups need checking and small problems appear over time. Skipping it can lead to a slow, outdated or hacked site, which is usually more expensive to fix than to prevent." },
+      { question: "How long does it take to build a business website?", answer: "A small site often takes a few weeks when the content is ready, and longer for stores, custom features or several languages. The biggest delays usually come from content and feedback arriving late, not from the building itself." },
+    ],
+    relatedServiceSlugs: ["web-development", "small-business-websites", "business-landing-page"],
+  },
 ];
 
 export function getArticle(slug: string) {
@@ -1102,7 +1252,7 @@ export function articleText(article: Article) {
     article.title,
     ...article.sections.flatMap((section) => [
       section.heading,
-      ...section.blocks.flatMap((block) => ("items" in block ? block.items : block.type === "code" ? [] : [block.text])),
+      ...section.blocks.flatMap((block) => ("items" in block ? block.items : block.type === "code" ? [] : block.type === "figure" ? [block.alt, block.caption] : [block.text])),
     ]),
     ...article.faqs.flatMap((faq) => [faq.question, faq.answer]),
   ].join(" ");

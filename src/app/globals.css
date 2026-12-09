@@ -1151,3 +1151,8 @@ body:has(.home-page) .introduction-video[data-expanded="false"] .introduction-vi
 .launch-group details { margin: .35rem 0 0 2.1rem; color: var(--text-secondary); font-size: .95rem; }
 .launch-group summary { cursor: pointer; color: var(--text-muted); font-size: .9rem; }
 .launch-group details p { margin: .4rem 0 0; line-height: 1.6; }
+
+.article-figure { margin: 1.75rem 0 2rem; }
+.article-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 16px; }
+.article-figure figcaption { margin-top: .7rem; color: var(--text-muted); font-size: .92rem; line-height: 1.6; }
+.article-figure figcaption a { color: var(--text-secondary); text-decoration: underline; text-underline-offset: 3px; }

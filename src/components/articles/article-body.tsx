@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { ArticleBlock } from "@/content/articles";
@@ -32,6 +33,13 @@ export function ArticleBlocks({ blocks }: { blocks: ArticleBlock[] }) {
         return <ul key={index}>{block.items.map((item) => <li key={item}><InlineText text={item} /></li>)}</ul>;
       case "ol":
         return <ol key={index}>{block.items.map((item) => <li key={item}><InlineText text={item} /></li>)}</ol>;
+      case "figure":
+        return (
+          <figure className="article-figure" key={index}>
+            <Image src={block.src} alt={block.alt} width={block.width} height={block.height} sizes="(min-width: 1024px) 760px, 100vw" />
+            <figcaption><InlineText text={block.caption} /></figcaption>
+          </figure>
+        );
       case "code":
         return <pre className="article-code" key={index} tabIndex={0} aria-label={`${block.language} code example`}><code>{block.code}</code></pre>;
     }

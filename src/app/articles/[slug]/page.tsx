@@ -112,7 +112,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         </div>
       </article>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
-      <ContactCta eyebrow="Build with AI" title="Planning an AI-powered feature?" copy="Share the workflow or product you have in mind. I’ll help identify a practical, reliable starting point." href="/contact?service=ai-automation" context={article.slug} />
+      {article.category === "Web development"
+        ? <ContactCta eyebrow="Plan your website" title="Planning a new website?" copy="Send me a short brief. I’ll tell you what is realistic for your scope and budget, and what to leave for later." href="/contact?service=web-development" context={article.slug} />
+        : <ContactCta eyebrow="Build with AI" title="Planning an AI-powered feature?" copy="Share the workflow or product you have in mind. I’ll help identify a practical, reliable starting point." href="/contact?service=ai-automation" context={article.slug} />}
     </>
   );
 }

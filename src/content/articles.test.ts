@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { articleReadingMinutes, articleText, articles, getArticle } from "./articles";
 import { gigs } from "./gigs";
@@ -39,6 +41,18 @@ describe("articles", () => {
     ]);
     for (const article of articles) {
       for (const [, href] of articleText(article).matchAll(/\]\((\/[^)#?]*)/g)) expect(routes, `${article.slug} links to ${href}`).toContain(href);
+    }
+  });
+
+  it("gives every article image a local file, descriptive alt text and a caption", () => {
+    for (const article of articles) {
+      for (const block of article.sections.flatMap((section) => section.blocks)) {
+        if (block.type !== "figure") continue;
+        expect(block.src.startsWith("/"), `${article.slug} ${block.src}`).toBe(true);
+        expect(existsSync(join(process.cwd(), "public", block.src)), `${article.slug} missing ${block.src}`).toBe(true);
+        expect(block.alt.length).toBeGreaterThanOrEqual(30);
+        expect(block.caption.length).toBeGreaterThan(10);
+      }
     }
   });
 
