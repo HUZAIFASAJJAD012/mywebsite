@@ -6,7 +6,7 @@ export const alt = "Project case study by Huzaifa Sajjad";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-const tones = { indigo: "#6366f1", cyan: "#22d3ee", violet: "#8b5cf6", teal: "#2dd4bf", blue: "#3b82f6", rose: "#fb7185" };
+const tones = { indigo: "#6366f1", cyan: "#22d3ee", violet: "#8b5cf6", teal: "#2dd4bf", blue: "#3b82f6", rose: "#fb7185", amber: "#f5b84c" };
 
 export default async function ProjectOpenGraphImage({ params }: { params: Promise<{ slug: string }> }) {
   const project = getProject((await params).slug);

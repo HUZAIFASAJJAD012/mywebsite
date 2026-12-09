@@ -17,7 +17,7 @@ export type Project = {
   repositoryUrl?: string;
   featured: boolean;
   coverImage?: string;
-  coverTone: "indigo" | "cyan" | "violet" | "teal" | "blue" | "rose";
+  coverTone: "indigo" | "cyan" | "violet" | "teal" | "blue" | "rose" | "amber";
   challenge: string;
   solution: string;
   responsibilities: string[];
@@ -27,6 +27,33 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    slug: "homepro-qatar",
+    title: "HomePro Qatar",
+    seoTitle: "HomePro Qatar Real Estate Website Development Case Study",
+    shortDescription: "A luxury real estate website for Qatar with advanced property search, filters, favourites, property services, a blog and a careers page.",
+    summary: "A responsive Next.js real estate website where visitors search properties for sale or rent in Qatar, narrow results with detailed filters, save favourites, browse property services and read market articles.",
+    category: ["Web Application", "Real Estate"],
+    filterGroup: "Web applications",
+    role: ["Full-Stack Web Developer"],
+    stack: ["Next.js", "Property search and filters", "User accounts", "Responsive design"],
+    liveUrl: "https://homepro-qatar.com/",
+    featured: false,
+    coverImage: "/homepro-qatar-cover.jpg",
+    coverTone: "amber",
+    challenge: "Help buyers and renters in Qatar find the right property quickly among many listings, while presenting the agency as a premium, trustworthy brand and offering its wider property services.",
+    solution: "A refined, gold-accented website with a hero search for buying or renting, a full property listing with filters for category, type, bedrooms, furnishing, price, location and reference number, grid and list views, favourites, user sign-in and registration, a services section grouped by category, a blog and a careers page.",
+    responsibilities: [
+      "Built the real estate website as a responsive Next.js application",
+      "Developed property search with filters for price, bedrooms, furnishing, location and reference number",
+      "Created grid and list property views with favourites",
+      "Built the property services section with category browsing",
+      "Implemented sign-in and registration and a blog and careers section",
+      "Prepared the production website for deployment",
+    ],
+    status: "live",
+    serviceSlugs: ["web-development", "full-stack-development", "nextjs-development"],
+  },
   {
     slug: "softwareforge",
     title: "SoftwareForge",

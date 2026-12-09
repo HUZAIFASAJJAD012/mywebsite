@@ -21,8 +21,9 @@ describe("project content", () => {
     ]);
   });
 
-  it("lists the newest projects first: SoftwareForge, Ewindi, Book My Lime, then Luna Ember", () => {
-    expect(projects.slice(0, 4)).toEqual([
+  it("lists the newest projects first: HomePro Qatar, SoftwareForge, Ewindi, Book My Lime, then Luna Ember", () => {
+    expect(projects.slice(0, 5)).toEqual([
+      expect.objectContaining({ slug: "homepro-qatar", liveUrl: "https://homepro-qatar.com/", coverImage: "/homepro-qatar-cover.jpg", status: "live" }),
       expect.objectContaining({ slug: "softwareforge", liveUrl: "https://softwareforge.agency/", coverImage: "/softwareforge-cover.jpg", status: "live" }),
       expect.objectContaining({ slug: "ewindi", liveUrl: "https://ewindi.com/en", coverImage: "/ewindi-cover.jpg", status: "live" }),
       expect.objectContaining({ slug: "bookmylime", liveUrl: "https://www.bookmylime.com/", coverImage: "/bookmylime-cover.jpg", status: "live" }),
