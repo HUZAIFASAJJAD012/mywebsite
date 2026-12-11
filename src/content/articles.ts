@@ -1200,6 +1200,7 @@ export async function POST(request: Request) {
           ] },
           { type: "p", text: "Then ask each person the same questions: what is included, how many revision rounds there are, who owns the code, domain and hosting accounts, what support you get after launch, and what is **not** included. The answer to the last question is often the most useful." },
           { type: "p", text: "When the site is built, run through my free [website launch checklist](/tools/website-launch-checklist) before you go live. It covers 35 checks on speed, search, security and accessibility, and it works for any website, whoever built it." },
+          { type: "p", text: "Selling to customers in the US or Europe? Check the rules first: [website accessibility law and the ADA and European Accessibility Act](/articles/website-accessibility-law-ada-european-accessibility-act) explains what applies to business websites." },
         ],
       },
       {
@@ -1240,6 +1241,139 @@ export async function POST(request: Request) {
       { question: "How long does it take to build a business website?", answer: "A small site often takes a few weeks when the content is ready, and longer for stores, custom features or several languages. The biggest delays usually come from content and feedback arriving late, not from the building itself." },
     ],
     relatedServiceSlugs: ["web-development", "small-business-websites", "business-landing-page"],
+  },
+  {
+    slug: "website-accessibility-law-ada-european-accessibility-act",
+    title: "Website accessibility law in 2026: what the ADA and the European Accessibility Act mean for your business",
+    seoTitle: "Website Accessibility Law: ADA & European Accessibility Act",
+    description:
+      "Does your business website need to be accessible? A plain-English guide to the US ADA and the EU Accessibility Act, with WCAG 2.1 AA checks to start today.",
+    excerpt:
+      "If you sell to customers in the United States or the European Union, accessibility is no longer optional. This guide explains how the ADA and the European Accessibility Act apply to business websites, what standard to aim for, and a practical checklist to start fixing the biggest problems.",
+    category: "Web development",
+    keywords: [
+      "website accessibility law",
+      "ADA website compliance",
+      "European Accessibility Act website",
+      "WCAG 2.1 AA checklist",
+      "EAA compliance for small business",
+      "accessible website for business",
+      "web accessibility statement",
+      "hire accessible web developer",
+    ],
+    publishedAt: "2026-12-11",
+    updatedAt: "2026-12-11",
+    sections: [
+      {
+        id: "quick-answer",
+        heading: "The quick answer",
+        blocks: [
+          { type: "p", text: "If your business serves customers in the **United States** or the **European Union**, you should treat website accessibility as a legal and commercial requirement, not a nice extra. In the US, private lawsuits under the Americans with Disabilities Act (ADA) regularly target business websites, and courts generally use **WCAG 2.1 Level AA** as the benchmark. In the EU, the **European Accessibility Act (EAA)** has applied since 28 June 2025 and covers many consumer-facing websites and online shops, including those run by companies outside the EU that sell into it." },
+          { type: "p", text: "The practical target is the same on both sides of the Atlantic: **build and test your website to WCAG 2.1 AA, or newer WCAG 2.2 AA, and keep evidence that you did.** The rest of this guide explains what that means and where to start." },
+          { type: "note", text: "This is a plain-English overview from a web developer, not legal advice. Laws, deadlines and exemptions differ by country and change over time, and many of the sources below are written by accessibility vendors, so check the details for your own situation with a qualified lawyer or your national authority." },
+        ],
+      },
+      {
+        id: "what-is-wcag",
+        heading: "What is WCAG, and why does everyone mention it?",
+        blocks: [
+          { type: "p", text: "The [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG22/) are the international standard for accessible websites, published by the W3C. They are organised around four ideas: content must be **perceivable**, **operable**, **understandable** and **robust**. Each rule has a conformance level: A, AA or AAA." },
+          { type: "p", text: "**Level AA** is the one laws and courts point to. Versions matter slightly: WCAG 2.1 is the common legal baseline today, and WCAG 2.2 adds extra rules, such as larger touch targets and better focus visibility. A site that meets 2.2 AA also meets 2.1 AA, so building for 2.2 is the safer choice for a new project." },
+        ],
+      },
+      {
+        id: "united-states",
+        heading: "The United States: the ADA and website lawsuits",
+        blocks: [
+          { type: "p", text: "For private businesses, the ADA does not contain a technical website standard. In practice, courts and plaintiffs' lawyers treat WCAG 2.1 AA as the yardstick. According to [Accessibility Checker](https://www.accessibilitychecker.org/blog/ada-website-lawsuits-by-state/), website accessibility lawsuits are filed in many states, with several accounts reporting a rise in federal filings in 2025." },
+          { type: "p", text: "Separately, the US Department of Justice has set WCAG 2.1 AA as the standard for state and local government websites, and in April 2026 it [pushed those compliance dates back by a year](https://www.duanemorris.com/alerts/doj_extends_ada_title_ii_digital_accessibility_deadlines_one_year_0426.html). That rule applies to public bodies, not private companies, but it shows where expectations are heading." },
+          { type: "ul", items: [
+            "Online shops, booking sites and service businesses are typical targets because customers must complete tasks, such as paying or booking.",
+            "Common complaints are missing image descriptions, forms without labels, poor colour contrast and pages that cannot be used with a keyboard or screen reader.",
+            "Many cases end in a settlement, so prevention is usually far cheaper than responding to a demand letter.",
+          ] },
+        ],
+      },
+      {
+        id: "european-union",
+        heading: "The European Union: the European Accessibility Act",
+        blocks: [
+          { type: "p", text: "The [European Accessibility Act](https://www.cookieyes.com/blog/european-accessibility-act/) is an EU directive that has applied since 28 June 2025. It covers a defined set of products and services, including e-commerce, banking services, e-books, and passenger transport booking. Each EU country has turned it into its own national law, and national authorities handle complaints and enforcement." },
+          { type: "ul", items: [
+            "**It can apply to non-EU businesses.** If you sell to consumers in the EU, the Act can apply to you wherever your company is based.",
+            "**Business-to-business sites are often outside the website rules.** The obligations focus on services provided to consumers. Whether you are covered depends on what you sell and to whom.",
+            "**Microenterprises have an exemption for services.** Generally this means fewer than 10 employees and annual turnover or balance sheet total of no more than €2 million. It does not cover products, and the conditions are narrow, so confirm it for your country before relying on it.",
+            "**The benchmark is EN 301 549**, the European standard, which currently maps to WCAG 2.1 AA. A newer version moves to WCAG 2.2, according to [Deque’s guide](https://www.deque.com/blog/european-accessibility-act-eaa-top-20-key-questions-answered/).",
+            "**Most countries expect an accessibility statement** on your website that explains how you meet the requirements and how people can report a problem.",
+          ] },
+        ],
+      },
+      {
+        id: "who-is-affected",
+        heading: "Does this apply to your business?",
+        blocks: [
+          { type: "p", text: "Ask yourself these questions:" },
+          { type: "ol", items: [
+            "Do you sell or take bookings online from customers in the US or EU?",
+            "Do you have an online shop, a booking form, a payment page or a customer account area?",
+            "Are you a larger company, or a business with 10 or more employees or more than €2 million turnover?",
+            "Do you run ads or a mailing list aimed at those markets?",
+          ] },
+          { type: "p", text: "If you answered yes to the first two, treat accessibility as a requirement. If you are not sure, a quick accessibility review is cheap compared with legal costs, and it also improves usability for every visitor." },
+        ],
+      },
+      {
+        id: "checklist",
+        heading: "A practical WCAG 2.1 AA starting checklist",
+        blocks: [
+          { type: "p", text: "These checks cover the problems that most often appear in complaints and audits. They are a starting point, not a full audit." },
+          { type: "ul", items: [
+            "**Text alternatives.** Every meaningful image has descriptive alt text; decorative images have empty alt text.",
+            "**Colour contrast.** Normal text has a contrast ratio of at least 4.5:1 against its background, and large text at least 3:1.",
+            "**Keyboard access.** You can reach and use every link, button, menu and form with the Tab, Enter and Escape keys, with no keyboard traps.",
+            "**Visible focus.** It is always clear which element has keyboard focus.",
+            "**Form labels and errors.** Every field has a proper label, and errors say what went wrong and how to fix it.",
+            "**Headings and landmarks.** One main heading, logical subheadings, and clear page regions so screen reader users can navigate.",
+            "**Zoom and reflow.** The page works at 200% zoom and on a narrow mobile screen without hidden or overlapping content.",
+            "**Media.** Videos have captions, and audio has a transcript. Nothing plays automatically with sound.",
+            "**Motion.** Respect the reduced-motion setting and avoid flashing content.",
+            "**Page language and titles.** Each page declares its language and has a unique, descriptive title.",
+            "**Target size (WCAG 2.2).** Buttons and links are large enough to tap, at least 24 by 24 CSS pixels.",
+          ] },
+          { type: "p", text: "Useful free tools include the Lighthouse accessibility audit in Chrome, [WAVE](https://wave.webaim.org/) and the axe DevTools extension. They catch only part of the problems, so also test with the keyboard and, ideally, a screen reader. My free [website launch checklist](/tools/website-launch-checklist) includes accessibility checks alongside speed, search and security." },
+        ],
+      },
+      {
+        id: "overlays",
+        heading: "Be careful with “one-line fix” accessibility widgets",
+        blocks: [
+          { type: "p", text: "You will see products that promise to make a site compliant by adding a script or an icon in the corner of the page. Accessibility specialists widely warn that these overlays cannot fix problems in the underlying code, and sites that use them have still been sued. A widget can be a helpful extra for users, but it is not a substitute for building the site properly." },
+          { type: "p", text: "The reliable approach is accessible design and code from the start: semantic HTML, sensible colours, keyboard support and testing. That is how I build websites, and it is far easier to do at the beginning than to retrofit." },
+        ],
+      },
+      {
+        id: "statement-and-evidence",
+        heading: "Keep evidence: an accessibility statement and a test log",
+        blocks: [
+          { type: "ul", items: [
+            "**Publish an accessibility statement** that names the standard you aim for (for example WCAG 2.1 AA or 2.2 AA), any known gaps, and an email address for reports.",
+            "**Keep a simple test log:** the date, the pages and flows you tested, the tools used and what you fixed.",
+            "**Respond to complaints promptly.** Showing quick, genuine effort matters in both legal systems.",
+            "**Re-test after changes.** New pages, new plugins and redesigns can introduce new barriers.",
+          ] },
+          { type: "p", text: "If you would like an accessibility review of your website, or you are planning a new site that must meet WCAG from day one, you can [contact me](/contact) with your site address and the markets you sell to. I will tell you where the biggest risks are." },
+        ],
+      },
+    ],
+    faqs: [
+      { question: "Do small businesses have to make their website accessible?", answer: "It depends on where your customers are and what you sell. In the US, small businesses can be sued under the ADA. In the EU, microenterprises may be exempt from the services rules, but the exemption is narrow and does not cover products. Check your own situation, and note that accessibility also helps more customers use your site." },
+      { question: "What WCAG level should my website meet?", answer: "Aim for WCAG 2.1 Level AA at a minimum, which is the benchmark used by courts in the US and by the main European standard. For a new site, WCAG 2.2 AA is the safer target because it includes everything in 2.1 AA and adds extra requirements." },
+      { question: "Does the European Accessibility Act apply to businesses outside the EU?", answer: "It can. If you sell covered products or services to consumers in the EU, the rules can apply regardless of where your company is based. Business-to-business websites are often outside the website obligations, so confirm with a lawyer or your national authority." },
+      { question: "Can an accessibility widget make my website compliant?", answer: "No. Overlay widgets cannot fix problems in the underlying code, and accessibility specialists widely advise against relying on them. Real compliance comes from building and testing the site with semantic HTML, good contrast, keyboard support and clear forms." },
+      { question: "How do I test my website for accessibility?", answer: "Run an automated check with Lighthouse, WAVE or axe, then test manually: navigate the whole site with only the keyboard, zoom to 200%, and try a screen reader on key pages such as the home page, contact form and checkout. Automated tools find only part of the issues." },
+      { question: "Do I need an accessibility statement?", answer: "Many EU countries expect one, and it is good practice anywhere. It should say which standard you follow, list known limitations and give a way to report problems. It supports your case that you take accessibility seriously." },
+    ],
+    relatedServiceSlugs: ["web-development", "small-business-websites", "nextjs-development"],
   },
 ];
 

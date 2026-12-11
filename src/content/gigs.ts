@@ -54,7 +54,7 @@ export const gigs: Gig[] = [
     heroTitle: "Custom websites built around your business",
     description: "Professional websites with clear content structure, responsive design, accessibility and search-ready foundations.",
     searchTitle: "Freelance Web Developer for Custom Websites",
-    searchDescription: "Hire a freelance web developer for custom business websites in Kuwait and worldwide: responsive design, fast performance, accessibility and SEO-ready structure.",
+    searchDescription: "Hire a freelance web developer for custom business websites for clients in the US, Europe, Kuwait and worldwide: fast, accessible and SEO-ready.",
     searchTerms: ["freelance web developer", "website development services", "freelance web developer Kuwait", "custom website developer", "hire web developer"],
     intro: "A professional website should make the business easier to understand and the next action easier to take. I develop custom business and corporate websites with thoughtful content hierarchy, responsive behaviour, accessible interactions and technical foundations that search engines can crawl.",
     idealFor: ["Businesses that have outgrown an outdated website", "Companies needing a credible corporate presence", "Service teams improving lead and contact journeys", "Organisations publishing structured products or resources"],

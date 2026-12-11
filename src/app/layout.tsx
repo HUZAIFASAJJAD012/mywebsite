@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   applicationName: profile.name,
   title: { default: "Freelance Web Developer & Full-Stack Developer | Huzaifa Sajjad", template: "%s — Huzaifa Sajjad" },
-  description: "Huzaifa Sajjad is a freelance web developer and full-stack developer building fast websites, web apps, mobile apps and APIs for clients in Kuwait and worldwide.",
+  description: "Huzaifa Sajjad is a freelance web developer and full-stack developer building fast websites, web apps, mobile apps and APIs for clients in the United States, Europe, Kuwait and worldwide.",
   authors: [{ name: profile.name, url: siteUrl }],
   creator: profile.name,
   publisher: profile.name,
