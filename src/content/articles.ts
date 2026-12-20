@@ -846,6 +846,7 @@ export async function POST(request: Request) {
         heading: "Change 5: Search is changing, but the basics still win",
         blocks: [
           { type: "p", text: "More searches now show AI-generated summaries beside or above the usual blue links. Nobody outside the search companies knows exactly how those features will evolve, so be careful with anyone who promises a secret formula for 2027." },
+          { type: "p", text: "AI summaries are also changing how people click. See [what the research shows and what business websites should do](/articles/google-ai-overviews-fewer-clicks-what-business-websites-should-do)." },
           { type: "p", text: "What reliably helps, whatever the interface looks like:" },
           { type: "ul", items: [
             "**Pages that answer a specific question clearly,** in plain language, written for people first.",
@@ -1387,6 +1388,111 @@ export async function POST(request: Request) {
       { question: "Do I need an accessibility statement?", answer: "Many EU countries expect one, and it is good practice anywhere. It should say which standard you follow, list known limitations and give a way to report problems. It supports your case that you take accessibility seriously." },
     ],
     relatedServiceSlugs: ["web-development", "small-business-websites", "nextjs-development"],
+  },
+  {
+    slug: "google-ai-overviews-fewer-clicks-what-business-websites-should-do",
+    title: "Google’s AI answers are changing who clicks: what business websites should do in 2027",
+    seoTitle: "Google AI Overviews Cut Clicks: What Business Websites Should Do",
+    description:
+      "Google’s AI summaries change how people click. See the Pew and Chartbeat data, what Google’s own guide says, and a practical plan for small business websites.",
+    excerpt:
+      "When Google shows an AI summary, fewer people click through to websites. This guide explains what the research shows, what Google says site owners should do, and a practical plan for keeping your business visible and getting enquiries when clicks are harder to win.",
+    category: "SEO & search",
+    keywords: [
+      "Google AI Overviews",
+      "AI Overviews fewer clicks",
+      "AI Mode SEO",
+      "SEO in 2027",
+      "how to get cited in AI Overviews",
+      "zero-click search",
+      "AI search for small business",
+      "Search Console generative AI report",
+    ],
+    publishedAt: "2026-12-20",
+    updatedAt: "2026-12-20",
+    sections: [
+      {
+        id: "quick-answer",
+        heading: "The quick answer",
+        blocks: [
+          { type: "p", text: "Yes, **AI summaries reduce clicks** on the results beneath them. In the best-known study, Pew Research found that people clicked a regular search result in **8% of visits when an AI summary appeared, against 15% when it did not**. Publishers have also reported large falls in Google referrals. At the same time, Google says that **ordinary SEO still applies** to its AI features, and that there is no special markup or file you need." },
+          { type: "p", text: "For a business website, the practical answer is not a trick. It is to **publish things only you can say, make every page easy to index and quote, measure what Google now reports, and make the clicks you do get count.** The rest of this guide explains each step with the evidence behind it." },
+          { type: "note", text: "The numbers below come from specific studies with limits, which I describe next to each one. None of them measures small business websites directly, so check your own Search Console data before drawing conclusions about your site." },
+        ],
+      },
+      {
+        id: "what-research-shows",
+        heading: "What the research shows about clicks",
+        blocks: [
+          { type: "figure", src: "/articles/ai-summary-click-rates.png", width: 1600, height: 900, alt: "Bar chart of Pew Research findings: 15% of visits click a regular result without an AI summary, 8% with an AI summary, and 1% click a link inside the summary.", caption: "Source: [Pew Research Center](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/), July 2025. Browsing data from 900 US adults in March 2025, matched to 68,879 Google searches. One study, US only." },
+          { type: "p", text: "Pew’s analysis is the clearest public measurement. Of the Google searches in its study, 18% produced an AI summary. When one appeared, people clicked a regular result in 8% of visits, compared with 15% when there was no summary. Clicks on links **inside** the summary were rare, at 1% of visits to pages with one." },
+          { type: "p", text: "There are limits to keep in mind. The data covers US adults and Google only, the click categories are inferred from the pages people visited next, and the AI summary shown for a search can change over time. Google has also said that it sees overall click volume from Search as relatively stable and has questioned the methods of some studies. The honest summary is that **clicks on a given search are lower when an AI summary appears**, while the net effect on any one website depends on which searches matter to it." },
+        ],
+      },
+      {
+        id: "publisher-traffic",
+        heading: "What publishers are reporting",
+        blocks: [
+          { type: "figure", src: "/articles/google-search-traffic-change.png", width: 1600, height: 900, alt: "Bar chart of Google organic search traffic change for news and media sites from November 2024 to November 2025: worldwide down 33 percent, United States down 38 percent.", caption: "Source: Chartbeat data in the [Reuters Institute Trends and Predictions 2026](https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2026) report, as covered by [Press Gazette](https://pressgazette.co.uk/media-audience-and-business-data/google-traffic-down-2025-trends-report-2026/). About 2,500 news and media sites; not business websites." },
+          { type: "p", text: "Chartbeat data reported by the Reuters Institute shows organic Google search traffic to roughly 2,500 news and media sites fell by about **a third worldwide and 38% in the United States** between November 2024 and November 2025. The same report found that media leaders expect search referrals to keep falling, although that is an opinion survey of senior publishing executives, not a measurement." },
+          { type: "p", text: "Be careful about applying this to your own business. Publishers depend on answer-style traffic, such as weather, news and general questions, which is the content AI summaries replace most easily. A local service business that people search for by name or by a specific need is in a different position. I could not find a published measure for small business sites, so treat the publisher numbers as a warning sign, not a forecast." },
+        ],
+      },
+      {
+        id: "what-google-says",
+        heading: "What Google says site owners should do",
+        blocks: [
+          { type: "figure", src: "/articles/ai-search-guidance-steps.png", width: 1600, height: 900, alt: "Five numbered steps from Google's guidance: be indexed and snippet-eligible, publish content only you can write, show a unique point of view, keep facts accurate, and measure in Search Console.", caption: "A summary of Google Search Central’s [guide to optimizing for generative AI features](https://developers.google.com/search/docs/appearance/ai-features). The order is mine; the advice is Google’s." },
+          { type: "p", text: "Google’s own guide is short and, importantly, reassuring. It says that optimising for AI search **is still SEO**, and that you do not need to do everything in the guide to succeed. The points that matter most:" },
+          { type: "ul", items: [
+            "**Be eligible.** A page must be indexed and eligible to be shown in Google Search with a snippet. Make sure your content is crawlable and that you have not blocked snippets.",
+            "**No special markup is required.** Google says structured data is not required for its generative AI search and that there is no special schema to add, although it is still worth using for normal rich results.",
+            "**No AI-only files.** Google says you do not need new machine-readable or AI text files to appear in Search. Files such as `llms.txt` neither help nor harm your Google visibility, though other AI services may read them.",
+            "**Create non-commodity content.** Generic advice that could be written by anyone, such as “7 tips for first-time homebuyers”, adds little. Google asks for a unique point of view, for example a first-hand review rather than a summary of existing pages.",
+            "**Keep facts accurate and up to date,** and organise pages with clear headings.",
+            "**Do not rewrite pages just for AI, chop them into tiny pieces, or mass-produce pages.** Google says scaled page creation aimed at rankings violates its spam policy.",
+          ] },
+        ],
+      },
+      {
+        id: "action-plan",
+        heading: "A practical plan for a small business website",
+        blocks: [
+          { type: "ol", items: [
+            "**Measure first.** In Search Console, look at your Performance report and the generative AI reporting Google describes in its guide. Note which pages and queries earn impressions, and compare equal date ranges. You cannot fix what you have not measured.",
+            "**Write what only you can write.** Case studies from real projects, your own prices and processes, local knowledge, original photos and data. If a competitor could publish the same page after reading three others, an AI summary can replace it.",
+            "**Keep pages snippet-friendly.** Do not add `nosnippet` or restrictive snippet limits to pages you want quoted. Start each section with a clear, direct answer, then give the detail.",
+            "**Strengthen searches for your name.** People who already know you search by name. A consistent name, a complete Google Business Profile if you serve local customers, reviews and profiles on LinkedIn or other platforms all make it easier for people to find you directly.",
+            "**Make every click count.** If clicks are scarcer, conversion matters more. Check that your contact page works, your call to action is obvious on mobile, and your pages load quickly. My [website launch checklist](/tools/website-launch-checklist) covers these basics.",
+            "**Build channels you control.** An email list, a LinkedIn audience and referrals do not depend on one search engine’s layout.",
+            "**Update important pages.** When prices, services or facts change, change the page, and show the update date.",
+          ] },
+        ],
+      },
+      {
+        id: "what-to-avoid",
+        heading: "What not to do",
+        blocks: [
+          { type: "ul", items: [
+            "**Do not pay for “guaranteed AI citations”.** Nobody controls what Google’s AI cites, and Google’s guide recommends no such shortcut.",
+            "**Do not publish mass-generated pages.** Dozens of near-identical city or keyword pages risk Google’s scaled content abuse policy.",
+            "**Do not fake mentions or reviews.** Google lists seeking inauthentic mentions among things you do not need to do.",
+            "**Do not block search or AI crawlers out of fear without thinking it through.** Blocking can remove you from the places where people find you. Decide deliberately, page by page if needed.",
+            "**Do not invent statistics.** If you cannot source a figure, leave it out. Accuracy is part of what Google asks for.",
+          ] },
+          { type: "p", text: "If you want a second opinion on how your site would stand up, you can [contact me](/contact) or read my [SEO service](/services/seo-services). I will tell you what is realistic for your market." },
+        ],
+      },
+    ],
+    faqs: [
+      { question: "Do Google AI Overviews really reduce website clicks?", answer: "Pew Research found that people clicked a regular search result in 8% of visits when an AI summary appeared versus 15% when it did not, and publishers report large falls in Google referrals. Google says overall clicks have been relatively stable and disputes some methods, so the effect on your site depends on which searches matter to you. Check your own Search Console data." },
+      { question: "How do I get my website cited in Google AI Overviews?", answer: "Google says a page must be indexed and eligible to appear with a snippet, and that ordinary SEO applies. Publish accurate, original content with a clear point of view, keep pages crawlable and update them when facts change. There is no special markup, and no one can guarantee a citation." },
+      { question: "Do I need an llms.txt file for Google?", answer: "No. Google says you do not need AI text files or special machine-readable files to appear in Google Search, and that such files neither help nor harm your rankings there. Other AI services may read them, so adding one is harmless." },
+      { question: "Is SEO dead because of AI search?", answer: "No. Google’s own guidance says optimising for generative AI features is still SEO. What is changing is that generic answers are easier to replace, so original, first-hand and trustworthy content matters more, and measuring and converting the clicks you do get matters more." },
+      { question: "Can I see AI Overviews data in Google Search Console?", answer: "Google’s guide says Search Console can show how people find your content through AI experiences such as AI Overviews and AI Mode, and names a generative AI performance report and an Insights report. Check the current Search Console help pages for exactly what is included." },
+      { question: "Should I block AI crawlers from my website?", answer: "That is a business decision. Blocking can stop AI products from reading your content, but it can also remove you from the places people ask questions. Google’s search crawler is separate from other AI crawlers. Decide deliberately and review it as the tools change." },
+    ],
+    relatedServiceSlugs: ["seo-services", "web-development", "small-business-websites"],
   },
 ];
 
