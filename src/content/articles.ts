@@ -1494,6 +1494,156 @@ export async function POST(request: Request) {
     ],
     relatedServiceSlugs: ["seo-services", "web-development", "small-business-websites"],
   },
+  {
+    slug: "how-i-built-this-website-nextjs-seo-accessibility-performance",
+    title: "How I built this website: the stack, the checks, and what I measured (including a 3D hero that was too slow)",
+    seoTitle: "How I Built This Next.js Website: Stack, SEO & Real Results",
+    description:
+      "A behind-the-scenes look at this Next.js portfolio: the stack, SEO and consent setup, six release checks, and Lighthouse results, including a 3D hero I had to fix.",
+    excerpt:
+      "Most guides tell you what to do. This one shows what I actually did on this site: the technology and rules behind it, how I test SEO before every release, the Lighthouse numbers I measured, and a performance problem in my own homepage that I found and fixed.",
+    category: "Web development",
+    keywords: [
+      "how I built my portfolio website",
+      "Next.js portfolio website",
+      "Next.js SEO setup",
+      "Lighthouse score Next.js",
+      "React Three Fiber performance",
+      "total blocking time fix",
+      "Next.js 16 App Router",
+      "freelance developer website",
+    ],
+    publishedAt: "2026-12-20",
+    updatedAt: "2026-12-20",
+    sections: [
+      {
+        id: "quick-answer",
+        heading: "The short version",
+        blocks: [
+          { type: "p", text: "This website is a **Next.js 16** application written in strict TypeScript, with content stored as typed data and a set of automated checks that run before anything is published. The article pages score **99 for performance and 100 for accessibility and SEO** in a desktop Lighthouse test of the production build. My homepage did not: it scored **64**, and I will show exactly why and how I fixed it." },
+          { type: "p", text: "I build with AI coding assistants and review what they produce. The checks in this article are what keeps that honest, because they catch mistakes whoever, or whatever, wrote the code. Every number below is something I measured on this site, with the limits of each test stated." },
+        ],
+      },
+      {
+        id: "the-rules",
+        heading: "Start with written rules",
+        blocks: [
+          { type: "p", text: "Before building features, I wrote the rules the site has to follow in a file in the repository. The important ones:" },
+          { type: "ul", items: [
+            "**Speed targets:** largest contentful paint of 2.2 seconds or less, interaction to next paint of 150 milliseconds or less, and layout shift of 0.05 or less. Google’s “good” thresholds are 2.5 seconds, 200 milliseconds and 0.1, so mine are deliberately stricter.",
+            "**Accessibility target:** WCAG 2.2 AA, with reduced-motion support for people who turn animation off.",
+            "**Server rendering by default.** Interactive code runs in the browser only where it needs to.",
+            "**No invented numbers.** No made-up project metrics and no testimonials I cannot show. If I do not have a figure, the page does not state one.",
+          ] },
+          { type: "p", text: "Writing rules down matters more when you use AI tools, because they will happily produce something plausible that breaks them. A rule that a test can check is much more useful than one that lives in my head." },
+        ],
+      },
+      {
+        id: "the-stack",
+        heading: "The stack, and why",
+        blocks: [
+          { type: "ul", items: [
+            "**Next.js 16 (App Router) with React 19 and TypeScript in strict mode.** Pages are rendered on the server or built ahead of time, which keeps the JavaScript sent to visitors small.",
+            "**Tailwind CSS 4** for design tokens and styling.",
+            "**Motion** for animation, loaded through its lazy feature loader so the animation code does not block the first paint.",
+            "**React Three Fiber** for the 3D element in the homepage hero. It is experimental, switched on by a flag, and loaded only in the browser.",
+            "**Zod** to validate the contact form on the server, and **Nodemailer** to deliver messages.",
+            "**Vitest** for tests, and ESLint for code rules.",
+          ] },
+          { type: "p", text: "The part I would recommend to anyone is storing content as **typed data**. Projects, services and these articles are TypeScript objects, not loose pages. That means the compiler knows what a project must contain, and tests can check the content itself." },
+        ],
+      },
+      {
+        id: "tests-on-content",
+        heading: "Tests that check the content, not just the code",
+        blocks: [
+          { type: "figure", src: "/articles/release-checks-pipeline.png", width: 1600, height: 900, alt: "Six numbered boxes showing the release checks in order: lint, type check, unit tests, build, crawl check and Lighthouse.", caption: "The six checks every change goes through before it is deployed." },
+          { type: "p", text: "The site has 34 automated tests across 8 files. Many of them check content rather than logic. They make sure every article link points to a page that exists, article titles and descriptions stay within search-friendly lengths, section anchors are unique, every article image exists and has descriptive alt text, and the order of projects on the portfolio page is what I intend." },
+          { type: "p", text: "A separate script, `pnpm seo:check`, then visits every URL listed in the sitemap and checks the title and description length, that there is exactly one main heading, a canonical address and indexability. It exists because tests on source files cannot see what a search engine actually receives." },
+          { type: "p", text: "It has already paid for itself. One day it flagged my homepage description as too long, at 187 characters, after a wording change, before the change went live." },
+        ],
+      },
+      {
+        id: "seo-and-privacy",
+        heading: "SEO, structured data and consent",
+        blocks: [
+          { type: "ul", items: [
+            "**Metadata and canonical addresses** are generated per page, so every page has its own title, description and a self-referencing canonical.",
+            "**Structured data** (JSON-LD) describes the person behind the site, the website, each article, each article’s FAQ, breadcrumbs, and the launch checklist tool.",
+            "**The sitemap uses real dates.** Where I do not know when a page last changed, I leave the date out instead of stamping everything with one value.",
+            "**robots.txt names AI crawlers explicitly.** Search engines and AI assistants such as OpenAI, Anthropic and Perplexity crawlers are allowed. It is a decision I can reverse if I change my mind.",
+            "**An llms.txt file** lists my key pages for AI tools. Google says it does not use such files for Search, so it will not help or harm my Google ranking, but other tools may read it.",
+            "**Consent Mode defaults.** For visitors in the European Economic Area, the United Kingdom and Switzerland, analytics and advertising storage start as denied until the visitor chooses.",
+          ] },
+          { type: "p", text: "If you want to check your own site against these basics, my free [website launch checklist](/tools/website-launch-checklist) covers search, speed, accessibility, security and tracking." },
+        ],
+      },
+      {
+        id: "what-i-measured",
+        heading: "What I measured, and the problem I found",
+        blocks: [
+          { type: "p", text: "I ran Lighthouse (desktop settings) against a local production build using headless Chrome. For an article page, the results were:" },
+          { type: "ul", items: [
+            "**Performance 99, accessibility 100, SEO 100, best practices 96.**",
+            "Largest contentful paint 0.9 seconds, layout shift 0.001 and total blocking time 0 milliseconds.",
+          ] },
+          { type: "p", text: "The best-practices score is 96 because of browser console errors. I checked them: they come from a Vercel analytics script that only exists on Vercel’s servers, so it returns a 404 when I test locally. It is a testing artefact, not a bug visitors see." },
+          { type: "p", text: "The homepage told a different story. It scored **64 for performance**, with **770 milliseconds of total blocking time**. Accessibility and SEO were still 100, so the problem was specific. Switching the 3D hero off and re-testing took blocking time down to 60 milliseconds and the score to 100. The culprit was clear." },
+        ],
+      },
+      {
+        id: "the-fix",
+        heading: "The fix: wait until the page is idle",
+        blocks: [
+          { type: "p", text: "I had already loaded the 3D scene lazily, paused it when it scrolled off screen and disabled it for visitors who prefer reduced motion. I assumed that was enough. The measurement said otherwise: the scene still started right away, competing with everything else that happens at load." },
+          { type: "ul", items: [
+            "The scene now starts only after the page has finished loading and the browser reports it is idle.",
+            "It is skipped for visitors who have data-saver switched on or devices that report very little memory or very few processor cores. They keep a static background.",
+            "Reduced-motion visitors still get the static version, as before.",
+          ] },
+          { type: "figure", src: "/articles/homepage-blocking-time.png", width: 1600, height: 900, alt: "Bar chart of homepage total blocking time: 770 milliseconds before, 60 milliseconds with the 3D hero off, and 20 milliseconds after starting the scene when idle.", caption: "Homepage total blocking time in headless Chrome. Performance score: 64 before, 100 with the 3D hero off, and 100 after the fix." },
+          { type: "p", text: "After the change, the homepage scores 100 for performance with 20 milliseconds of blocking time, and the 3D scene still appears for visitors whose devices can run it." },
+          { type: "note", text: "Honest limits: this is lab data from headless Chrome without a graphics card, which renders 3D in software and exaggerates the cost. A real phone or laptop will behave differently. Lighthouse is also not field data. I have Vercel Speed Insights installed to watch real visitors, and I trust that over any single lab run." },
+        ],
+      },
+      {
+        id: "lessons",
+        heading: "What I would tell you if you are building your own",
+        blocks: [
+          { type: "ol", items: [
+            "**Measure before you assume.** “It is lazy-loaded, so it is fine” was wrong for my homepage.",
+            "**Turn your rules into checks.** A target nobody tests is a wish.",
+            "**Test the content, not just the code.** Broken links and over-long descriptions are bugs too.",
+            "**Look at what the crawler sees,** not just what your source files say.",
+            "**Do not trust a perfect score blindly.** Automated accessibility tools find only part of the problems, so I still test with the keyboard. See my guide to [website accessibility law](/articles/website-accessibility-law-ada-european-accessibility-act) for a practical checklist.",
+            "**Write down the limits of your own tests.** It protects you from believing your own numbers.",
+          ] },
+          { type: "p", text: "To see the finished result, browse the [projects](/projects) built the same way, or [contact me](/contact) if you would like a website built with this level of checking." },
+        ],
+      },
+      {
+        id: "next-steps",
+        heading: "What I have not done yet",
+        blocks: [
+          { type: "ul", items: [
+            "Reviewed real-visitor speed data over a longer period, rather than lab tests.",
+            "Tested every key page with a screen reader. Automated tools score the site 100 for accessibility, but that is not the same as a manual review.",
+            "Measured how the homepage behaves on low-end phones on a slow connection.",
+          ] },
+          { type: "p", text: "I will update this article when I have those results." },
+        ],
+      },
+    ],
+    faqs: [
+      { question: "What is this website built with?", answer: "It is built with Next.js 16 using the App Router, React 19, TypeScript in strict mode and Tailwind CSS 4. Animation uses the Motion library, the 3D hero uses React Three Fiber, and tests run on Vitest. Content such as projects and articles is stored as typed data." },
+      { question: "Why was the homepage slower than the article pages?", answer: "The homepage starts a 3D scene in the hero. Lighthouse measured 770 milliseconds of blocking time and a performance score of 64 in headless Chrome. Starting the scene only when the browser is idle reduced blocking time to 20 milliseconds and raised the score to 100." },
+      { question: "Is a 3D hero bad for performance?", answer: "It can be if it starts at page load. Lazy-loading alone was not enough in my test. Starting it when the page is idle, pausing it offscreen and skipping it for data-saver, low-memory and reduced-motion visitors keeps it from slowing down first interaction." },
+      { question: "How do you test SEO before publishing?", answer: "A script visits every URL in the sitemap and checks the title and description length, a single main heading, canonical addresses and indexability. Automated tests also check that article links point to real pages and that descriptions stay within search-friendly limits." },
+      { question: "How does the site handle cookie consent for European visitors?", answer: "For visitors in the European Economic Area, the United Kingdom and Switzerland, analytics and advertising storage default to denied under Google Consent Mode until the visitor chooses. The privacy policy explains what is collected." },
+      { question: "Are the Lighthouse scores real-user data?", answer: "No. They come from lab tests on a local production build using headless Chrome. Real-visitor data, such as the Core Web Vitals report in Search Console or Vercel Speed Insights, is the better measure and can differ from lab results." },
+    ],
+    relatedServiceSlugs: ["web-development", "nextjs-development", "small-business-websites"],
+  },
 ];
 
 export function getArticle(slug: string) {
