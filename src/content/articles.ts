@@ -190,7 +190,7 @@ export const articles: Article[] = [
       "AI automation for business",
     ],
     publishedAt: "2026-11-18",
-    updatedAt: "2026-11-18",
+    updatedAt: "2026-12-20",
     sections: [
       {
         id: "what-is-claude-ai",
@@ -295,6 +295,7 @@ export async function POST(request: Request) {
         id: "risks-and-guardrails",
         heading: "Risks and guardrails",
         blocks: [
+          { type: "p", text: "Try this prompt on a local copy of a form with synthetic data. “Write a failing test for two rapid clicks on Submit. Assert that only one booking is created. Leave the implementation unchanged.” Check that the test fails for the expected reason. After the fix, simulate a network failure and verify that a deliberate retry still works. Include both checks in a [website repair proposal](/articles/make-money-with-claude-ai-2027#first-customer)." },
           { type: "p", text: "AI features are only valuable when they are dependable. Before launching anything built with or on Claude, put these guardrails in place:" },
           { type: "ul", items: [
             "Review and test all AI-generated code before it reaches production.",
@@ -351,15 +352,26 @@ export async function POST(request: Request) {
       "earn money with AI",
     ],
     publishedAt: "2026-11-23",
-    updatedAt: "2026-11-23",
+    updatedAt: "2026-12-20",
     sections: [
       {
         id: "quick-answer",
         heading: "The quick answer",
         blocks: [
-          { type: "p", text: "You do not make money from Claude itself; you make money by using Claude to solve a problem that someone already pays to have solved. The most reliable routes in 2027 are **freelance development and automation work, productised AI services, and small software products** built on the Claude API. Content, teaching and consulting come next." },
-          { type: "p", text: "The tool is available to everyone, so it is not the advantage. Your advantage is a skill clients trust (web development, data work, writing, operations), a niche you understand and a record of results you can show." },
-          { type: "note", text: "This guide contains no income promises. Earnings depend on your skills, market, pricing and consistency, and anyone quoting guaranteed monthly figures from AI is selling you something. All product, plan and programme details are accurate as of November 2026; check the official pages before you decide." },
+          { type: "p", text: "**Can Claude help me make money?** Yes, if you can deliver work a customer values. A restaurant pays for a booking form that works on a phone. Claude can help you trace the bug and draft tests. You still need to reproduce the failure, review the change and demonstrate the fix." },
+          { type: "note", text: "The examples below are hypothetical. They describe offers you can test with a potential customer. Earnings depend on demand, delivery costs and the price you agree." },
+        ],
+      },
+      {
+        id: "first-customer",
+        heading: "How to make money with Claude on a first project",
+        blocks: [
+          { type: "ol", items: [
+            "**Fix a mobile booking form.** Ask a restaurant owner where diners abandon a reservation. With permission, reproduce the issue on a test site. Give Claude a stripped-down form and ask it to write a test for a missing date. Deliver the patch and a short recording showing the error, correction and single confirmation. Use the [Luna Ember reservation flow](/projects/luna-ember) as a design reference.",
+            "**Draft replies for a service business.** Ask a local contractor which enquiries need a follow-up call. Use fictional requests to demonstrate a queue that flags missing addresses and drafts a reply. Have the owner review every draft. Agree on cases that should go straight to a person using this [automation checklist](/articles/best-ai-tools-for-small-business-2027#what-to-automate-first).",
+            "**Sell a small catalogue tool.** Offer a shop owner a trial with ten sample products. Turn supplier notes into draft listings and flag absent dimensions. Ask the owner to compare editing time with manual entry before offering a paid batch export. Reject any invented specifications and keep publication under the shop’s control.",
+          ] },
+          { type: "p", text: "Claude’s free plan has usage limits, so use it to explore a sample task, not to run a paid client job. For a hosted tool, check the current limits and [Anthropic’s plan and API rates](https://claude.com/pricing) and measure the cost of a complete batch, including retries. Divide by the number of accepted listings, then add hosting, support and review time before quoting a price." },
         ],
       },
       {
@@ -518,7 +530,7 @@ export async function POST(request: Request) {
       "AI business workflow",
     ],
     publishedAt: "2026-11-24",
-    updatedAt: "2026-11-24",
+    updatedAt: "2026-12-20",
     sections: [
       {
         id: "quick-answer",
@@ -602,6 +614,7 @@ export async function POST(request: Request) {
         id: "what-to-automate-first",
         heading: "What to automate first: a simple scoring method",
         blocks: [
+          { type: "p", text: "For an enquiry inbox, take ten fictional messages and mark the correct next step by hand. Include an incomplete address, a duplicate and an urgent complaint. Compare the draft queue with your labels and count how many replies need rewriting. If an urgent complaint slips through, keep manual triage while you revise the rules. See the [sample inbox pilot](/articles/make-money-with-claude-ai-2027#first-customer) for a scope you can give a developer." },
           { type: "p", text: "List every repetitive task in your business, then score each one from 1 to 5 on three questions:" },
           { type: "ul", items: [
             "**Frequency:** how often does this happen? Daily tasks score high.",

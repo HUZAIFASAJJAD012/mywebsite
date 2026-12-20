@@ -4,7 +4,7 @@ The codebase provides the technical foundation. Search visibility and lead quali
 
 ## Production launch
 
-1. Set the exact production values for `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_LINKEDIN_URL`, `NEXT_PUBLIC_GA_MEASUREMENT_ID`, `GOOGLE_SITE_VERIFICATION`, `BING_SITE_VERIFICATION` and `SITE_LAST_MODIFIED` in Vercel.
+1. Set the exact production values for `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_LINKEDIN_URL`, `NEXT_PUBLIC_GA_MEASUREMENT_ID`, `GOOGLE_SITE_VERIFICATION` and `BING_SITE_VERIFICATION` in Vercel.
 2. Confirm SMTP or the contact webhook delivers a real test enquiry before advertising the form.
 3. Verify the domain property in Google Search Console and Bing Webmaster Tools.
 4. Submit `https://www.huzaifasajjaddev.online/sitemap.xml` once.
@@ -32,4 +32,4 @@ Review results by page, country and device. Improve pages when real queries reve
 - Publish only articles grounded in Huzaifa's actual engineering work, decisions, screenshots or code examples.
 - Use genuine project repositories, client attribution where approved, professional profiles and relevant community contributions for links.
 - Never buy links, create doorway-city pages, invent reviews, publish fake metrics or generate duplicate keyword pages.
-- Update `SITE_LAST_MODIFIED` only after meaningful content changes.
+- Use page-specific modification dates in the sitemap. Omit unknown dates.

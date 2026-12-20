@@ -53,7 +53,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           <ProjectArt project={project} className="case-art" />
         </div></header>
         <div className="container">
-          <section className="case-section"><h2>Overview</h2><div><p>{project.summary}</p><p>This case study focuses on the product work and technical responsibilities that can be stated accurately without inventing commercial metrics.</p></div></section>
+          {project.workflow ? <section className="case-section"><h2>User journey</h2><p>{project.workflow}</p></section> : null}
           <section className="case-section"><h2>The challenge</h2><p>{project.challenge}</p></section>
           <section className="case-section"><h2>Solution & architecture</h2><p>{project.solution}</p></section>
           <section className="case-section"><h2>My responsibilities</h2><ul>{project.responsibilities.map((item) => <li key={item}>{item}</li>)}</ul></section>

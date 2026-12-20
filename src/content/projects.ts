@@ -18,6 +18,7 @@ export type Project = {
   featured: boolean;
   coverImage?: string;
   coverTone: "indigo" | "cyan" | "violet" | "teal" | "blue" | "rose" | "amber";
+  workflow?: string;
   challenge: string;
   solution: string;
   responsibilities: string[];
@@ -149,6 +150,7 @@ export const projects: Project[] = [
     featured: false,
     coverImage: "/luna-ember-cover.jpg",
     coverTone: "rose",
+    workflow: "A diner can narrow the menu by diet, check opening hours and reserve a table. To find the reservation later, the diner enters the booking reference and email address together.",
     challenge: "Give diners a quick way to find a dish they will enjoy and book a table without a phone call, while keeping the restaurant's atmosphere clear from the first screen.",
     solution: "A responsive site with a hero that leads to the menu and booking, a menu that can be searched and filtered by category and diet, a chef's picks page for signature dishes, and a reservation page with opening hours, booking rules and a way to find an existing booking by reference and email.",
     responsibilities: [
@@ -257,6 +259,7 @@ export const projects: Project[] = [
     featured: false,
     coverImage: "/project4.png",
     coverTone: "blue",
+    workflow: "A visitor can compare formats before starting a download. If a source only offers 720p, the interface leaves out 1080p and 4K. Once processing finishes, the visitor gets a private link that expires.",
     challenge: "Make public-media downloads direct and understandable without overstating available quality, retaining files unnecessarily or implying access to private and protected sources.",
     solution: "A focused Next.js product that validates public links, presents only source-reported formats from 480p through 8K, communicates processing status and provides private, expiring download links.",
     responsibilities: [
@@ -324,6 +327,7 @@ export const projects: Project[] = [
     featured: false,
     coverImage: "/nayro-cover.jpg",
     coverTone: "teal",
+    workflow: "A shopper can browse a collection, check the bag without leaving the listing and choose guest checkout. Prices appear in PKR, and the shopper can review cash on delivery terms and track the order after purchase.",
     challenge: "Create a store that feels premium and considered while still meeting local shopping expectations in Pakistan — clear delivery and returns terms, cash on delivery, simple guest checkout and an easy way to follow an order.",
     solution: "An editorial storefront with a full-bleed hero, curated collections and a restrained typographic style, supported by category navigation, sortable product listings, a cart drawer, sign-in or guest shopping choices and a dedicated order-tracking page.",
     responsibilities: [
