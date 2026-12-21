@@ -1,4 +1,5 @@
 import { profile, siteUrl } from "../content/profile";
+import { toIsoDateTime } from "./seo";
 
 const sameAs = [profile.githubUrl, profile.freelancerUrl, profile.linkedinUrl].filter(
   (url): url is string => Boolean(url),
@@ -68,7 +69,8 @@ export const profilePageJsonLd = {
   "@id": `${siteUrl}/about#profile-page`,
   name: `${profile.name} — Freelance Full-Stack Developer`,
   url: `${siteUrl}/about`,
-  dateModified: process.env.SITE_LAST_MODIFIED ?? "2026-08-25",
+  // Google requires a full date and time with a timezone, not a bare date.
+  dateModified: toIsoDateTime(process.env.SITE_LAST_MODIFIED?.trim() || "2026-08-25"),
   primaryImageOfPage: { "@id": `${siteUrl}/#portrait` },
   mainEntity: { "@id": `${siteUrl}/#person` },
   isPartOf: { "@id": `${siteUrl}/#website` },

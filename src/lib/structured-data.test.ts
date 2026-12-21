@@ -17,4 +17,8 @@ describe("identity structured data", () => {
     expect(profilePageJsonLd.primaryImageOfPage).toEqual({ "@id": personJsonLd.image["@id"] });
     expect(personJsonLd.image.contentUrl).toMatch(/\/myprofile\.png$/);
   });
+
+  it("gives the profile page a full date-time with a timezone for dateModified", () => {
+    expect(profilePageJsonLd.dateModified).toMatch(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(Z|[+-]\d{2}:\d{2})$/);
+  });
 });

@@ -1,10 +1,10 @@
 node_modules
 .next
 out
-.env*
 !.env.example
 *.log
 *.tsbuildinfo
 .DS_Store
 public/resume/*.pdf
 .vercel
+config.bat
